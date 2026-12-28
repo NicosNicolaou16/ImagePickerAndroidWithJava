@@ -21,7 +21,7 @@ This project is an example of my library, ImagePickerAndroid, implemented in Jav
 
 ## 🔧 Versioning
 
-*   **ImagePickerAndroid Version**: `2.6.3`
+*   **ImagePickerAndroid Version**: `2.6.5`
 *   **Target SDK**: `37`
 *   **Minimum SDK**: `28`
 *   **Kotlin Version**: `2.4.21`
