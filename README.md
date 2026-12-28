@@ -26,4 +26,4 @@ This project is an example of my library, ImagePickerAndroid, implemented in Jav
 *   **Minimum SDK**: `28`
 *   **Kotlin Version**: `2.4.21`
 *   **AGP Version**: `9.5.3`
-*   **Gradle Version**: `9.9.0`
+*   **Gradle Version**: `9.9.4`
